@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --color-primary: #1B7A43;
+    --color-fresh: #16A34A;
+    --color-paper: #F2F7F1;
+    --color-marigold: #F5B700;
+    --color-tandoor: #C9462B;
+    --color-ink: #112217;
+    --color-surface: #FFFFFF;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    background-image: radial-gradient(rgba(17, 34, 23, 0.085) 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.game-card {
+  border: 2px solid #112217;
+  box-shadow: 4px 4px 0 #112217;
+}
+
+.game-card-lg {
+  border: 2px solid #112217;
+  box-shadow: 6px 6px 0 #112217;
+}
+
+.game-btn {
+  border: 2px solid #112217;
+  box-shadow: 3px 3px 0 #112217;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.game-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #112217;
+}
+
+.game-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 #112217;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

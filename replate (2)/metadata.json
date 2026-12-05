@@ -1,0 +1,6 @@
+{
+  "name": "REPLATE",
+  "description": "A gamified food-surplus marketplace connecting local bakeries, cafés, restaurants, and grocers with customers to rescue quality food at discounted prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
